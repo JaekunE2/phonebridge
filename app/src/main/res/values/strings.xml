@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhoneBridge</string>
+    <string name="service_label">PhoneBridge Control</string>
+    <string name="service_desc">Lets a paired agent read the screen and perform taps, swipes and text input on your behalf. Active only while you start a session.</string>
+    <string name="notif_channel">PhoneBridge</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">폰브리지</string>
+    <string name="service_label">폰브리지 제어</string>
+    <string name="service_desc">연결된 에이전트가 화면을 읽고, 사용자를 대신해 탭·스와이프·텍스트 입력을 수행하도록 허용합니다. 세션을 시작한 동안에만 동작합니다.</string>
+    <string name="notif_channel">폰브리지</string>
+</resources>
